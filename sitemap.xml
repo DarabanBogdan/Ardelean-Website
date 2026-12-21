@@ -1,23 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
    <url>
-      <loc>https://www.site-ul-tau.ro/index.html</loc>
-      <lastmod>2025-04-29</lastmod>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/</loc>
+      <lastmod>2026-12-14</lastmod>
       <priority>1.0</priority>
    </url>
    <url>
-      <loc>https://www.site-ul-tau.ro/articole.html</loc>
-      <lastmod>2025-04-29</lastmod>
-      <priority>0.8</priority>
-   </url>
-   <url>
-      <loc>https://www.site-ul-tau.ro/intrebari.html</loc>
-      <lastmod>2025-04-29</lastmod>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/avocat-divort-baia-mare.html</loc>
+      <lastmod>2026-12-14</lastmod>
       <priority>0.9</priority>
    </url>
    <url>
-      <loc>https://www.site-ul-tau.ro/contact.html</loc>
-      <lastmod>2025-04-29</lastmod>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/avocat-penal-baia-mare.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/avocat-drept-civil-baia-mare.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/avocat-drept-comercial-baia-mare.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/avocat-dreptul-muncii-baia-mare.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/contact.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/intrebari.html</loc>
+      <lastmod>2026-12-14</lastmod>
       <priority>0.7</priority>
+   </url>
+   <url>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/articole.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <priority>0.6</priority>
+   </url>
+   <url>
+      <loc>https://avocat-ardelean-andrei-ioan.ro/politica-confidentialitate.html</loc>
+      <lastmod>2026-12-14</lastmod>
+      <priority>0.2</priority>
    </url>
 </urlset>
